@@ -23,7 +23,7 @@ A cement plant needs stone of a steady quality every week. The maps, lab results
 
 ## What it changes
 
-This work began as a proof of concept for one of Asia's largest cement producers, and it played a pivotal part in InstaDigin winning the contract.
+This work began as a proof of concept for one of Asia's largest cement producers, and it played a pivotal part in winning the contract.
 
 ## For the technical reader
 
@@ -37,6 +37,6 @@ This work began as a proof of concept for one of Asia's largest cement producers
 
 ---
 
-Built at InstaDigin. The source code is proprietary, so this repository explains the work and does not contain the code.
+The source code is proprietary, so this repository explains the work and does not contain the code.
 
 Pictures are AI-generated illustrations. More work, with tools you can try yourself: [planwithdata.github.io](https://planwithdata.github.io)
